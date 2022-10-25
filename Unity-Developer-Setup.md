@@ -36,6 +36,8 @@ If you are on Windows and use Crowdstrike, you have to use a root folder called 
 Install a version of Unity from the Hub if you don't already have one. It is imperative that you have an already installed version of Unity so that DLL required by Unity are properly installed. Otherwise you might end up having errors while building the editor resources because Unity won't be able to launch properly.
 
 ## SSH Setup for Github
+Create [SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
+) and upload it to github.
 
 ## Clone Unity repo
 - Go to [Unity github](https://github.cds.internal.unity3d.com/unity/unity).
