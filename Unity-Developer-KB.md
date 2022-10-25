@@ -163,3 +163,17 @@ e:\work\unity1\Runtime
 e:\work\unity1\Modules
 e:\work\unity1\Tests
 e:\work\unity1\Projects\Jam
+
+## Resharper giving you errors in C++?
+- Flush the caches: `C:\Users\sebastien.phaneuf\AppData\Local\JetBrains\Transient\ReSharperPlatformVs15\v191_278f5cf5\SolutionCaches`
+ 
+## Code coverage
+`perl utr.pl --suite=editor --testproject=Modules/QuickSearch/Tests/QuickSearch/ --enable-code-coverage --coverage-results-path="cov-path" --coverage-options="generateAdditionalMetrics;generateHtmlReport;assemblyFilters:+UnityEditor.QuickSearchModule"`
+
+## Unity Downloader CLI
+The Unity downloader cli allows you to make a build of a branch on katana and download the build.
+- `unity-downloader-cli -u editor/tech/search-window-uitk -c editor`
+
+## Bokken
+If using git, you might have to add the existing ssh key to git
+- `ssh -i /path/to/key`
