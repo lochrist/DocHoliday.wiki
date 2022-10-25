@@ -21,5 +21,38 @@ Very useful for listing commits since last trunk PR.
   - `git push origin <your_branch_name> -f`
 
 Diff against local branch
-- `git difftool -d -b <branch name>
+- `git difftool -d -b <branch name>`
 
+
+## Build unity
+
+- Build Debug with
+    - `je`
+- Build Release with
+    - `jer`
+- Build visual studio solution with
+    - `jp`
+- If building solutions gives errors, try
+    - `./jam ProjectFiles -sUSE_JAM_BACKEND=1`
+- Open visual studio solution with
+    - `de`
+- To build the Standalone player
+    - `./jam WinPlayer -sCONFIG=debug|release`
+- To build the bugreporter
+    - `./jam bugreporter -sCONFIG=debug|release`
+- To build old versions of Unity
+    - `./jam Editor* -sCONFIG=debug|release  (*Editor or WinEditor)`
+
+## Launching Unity
+- Open the Unity hub
+    - `unity`
+- Open unity with a project
+    - `unity -projectpath path/to/project`
+- Open unity with a new project
+    - `unity -createproject path/to/new/project`
+- Open unity with a new project from a template
+    - `unity -createproject path/to/new/project -cloneFromTemplate path/to/templat
+- Open unity with a new project and no UPM cache
+    - `UPM_NPM_CACHE_PATH=D:/Temp/npm UPM_CACHE_PATH=D:/Temp/upm unity -createproject path/to/new/project`
+- Launch a dev Unity build like a build from the Hub
+    - `D:\travail\unity\hub-installs\2022.1.0a12\Editor\Unity.exe -projectpath D:/travail/unity/projects/fogbugz/case-1367675 -useHub -hubIPC -cloudEnvironment production -hubSessionId YOUR_SESSION_ID -accessToken YOUR_ACCESS_TOKEN`
