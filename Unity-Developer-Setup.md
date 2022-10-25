@@ -41,3 +41,6 @@ Install a version of Unity from the Hub if you don't already have one. It is imp
 - Go to [Unity github](https://github.cds.internal.unity3d.com/unity/unity).
 - Clone repo
 `git clone git@github.cds.internal.unity3d.com:unity/unity.git gunity1`
+
+## Compile Unity and tests it!
+See [Unity Developer KB](Unity-Developer-KB) for more information on compilation.
