@@ -56,3 +56,63 @@ Diff against local branch
     - `UPM_NPM_CACHE_PATH=D:/Temp/npm UPM_CACHE_PATH=D:/Temp/upm unity -createproject path/to/new/project`
 - Launch a dev Unity build like a build from the Hub
     - `D:\travail\unity\hub-installs\2022.1.0a12\Editor\Unity.exe -projectpath D:/travail/unity/projects/fogbugz/case-1367675 -useHub -hubIPC -cloudEnvironment production -hubSessionId YOUR_SESSION_ID -accessToken YOUR_ACCESS_TOKEN`
+
+## Run Unity Tests
+- In Batch mode like Katana
+    - `unity -projectPath "C:\Work\tests\NewSceneTemplate_2020" -batchmode -testPlatform editmode -forgetProjectPath -automated "-forceFullStacktrace Assert" -api-profile NET_Standard_2_0 -runTests -automated -accept-apiupdate`
+- With UTR
+    - `perl utr.pl --suite=editor --fail-on-assert --generate-test-projects=verified --testproject=com.unity.quicksearch --zero-tests-are-ok=1 --testfilter=Unity.QuickSearch.QuickSearchToolTests.Search_SceneObjects(1)`
+
+    - perl utr.pl --suite=editor --fail-on-assert --zero-tests-are-ok=1 --testproject=Modules/QuickSearch/Tests/QuickSearch --clean-library`
+
+     -` perl utr.pl --suite=editor --fail-on-assert --zero-tests-are-ok=1 --testproject=Tests/EditModeAndPlayModeTests/GraphToolsFoundation --clean-library`
+- With UTR like Yamato
+    - Need qs_run_test project (found on Seb's google drive)
+    - Modify manifest.json accordingly.
+    - Copy this function into batch_profile:
+    ```
+    function utr() {
+        array=( "${@}" )
+        title 'testing...'
+        pd="$(dirname "$1")"
+        test_name="$(basename "$1")"
+        pl='./artifacts/projectlist.txt'
+        echo "$pd" > $pl
+        perl utr.pl --suite=editor --projectlist=$pl --open-report --testproject=$test_name ${array[@]:1}
+        local RETVAL=$?
+        if [ $RETVAL -ne 0 ] ; then
+            error "TEST $test_name"
+            return $RETVAL
+        else
+            update_title
+        fi
+    }
+    ```
+
+    - `utr ../tests/qs_run_tests --clean-library`
+
+    - `utr ../tests/qs_run_tests --clean-library --testfilter=TransactionManagerTests --editor-location="D:\travail\unity\hub-installs\2020.2.0a18\Editor"`
+    
+- PureCSharpTests:
+    - `perl utr.pl --suite=integration --testfilter=ExpressionEvaluatorTests`
+
+- Run ApiUpdater tests:
+    - `perl utr.pl --suite=ApiUpdater`
+
+- Run Native tests
+    - `perl utr.pl --fail-on-assert --suite=NativeEditor`
+
+- Some useful parameters for utr:
+    - `--reruncount=VALUE`     The maximum number of times to re-run failed tests to discover
+      instabilities, Default value: 0
+    
+    - `--repeat=VALUE`         Repeat test execution n times, Default value: 0
+      
+    - `--replay-path=VALUE`    Replays test session from specified path
+
+- To attach and debug to a test running with UTR, you have two choices:
+    - Add this line where you want to break:
+      System.Diagnostics.Debugger.Launch();
+
+    Sometimes it doesn't work. You can also add the folowing parameter to utr:
+    - `--debug`
