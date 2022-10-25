@@ -136,17 +136,17 @@ Some useful test command for project managed by our team:
 ## Documentation Generation
 # Unity API documentation
 - For trunk itself, documentation is done in the *.xml files. To generate documentation, use the project:
-    > unity -projectpath Tools/DocTools/UnityDocBrowser/
+    - `unity -projectpath Tools/DocTools/UnityDocBrowser/`
 
     You must open the prject twice after a build. Open the menu Window->Internal->Doc Browser
 - To validate the documentation, go into Tools/DocTools, then run
-    > perl ./verify.pl
+    - `perl ./verify.pl`
 
 - To generate the documentation, go into Tools/DocTools, then run
-    > perl ./run.pl
+    - `perl ./run.pl`
 
 - To generate the documentation for one file, go into Tools/DocTools, then run
-    > perl ./run.pl --onefile Search.QueryEngine_1
+    - `perl ./run.pl --onefile Search.QueryEngine_1`
 
     This is essentially generating the html for the documentation in the namespace "Search" for the class "QueryEngine". It is the name of the member in the xml file.
 
