@@ -1,5 +1,9 @@
 # How to setup a new machine
 
+## Setup VPN to work from home
+- Install GlobalProtect:
+    - https://confluence.unity3d.com/display/ITKB/GlobalProtect+VPN+Setup+Instructions
+
 ## Install Slack
 - unity3d.slack.com
 
@@ -11,3 +15,29 @@
 - Go into `c:/Program Files/Git/usr/bin` and rename perl.exe to something else. This ensures git bash will use the Strawberry Perl version of git.
 - Open Git bash, type: `which perl`
 
+## Install Visual Studio
+- Download Visual Studio Pro. Enter your Unity credentials.
+- Ensure to have : C++, C# and Unity Tools installed.
+
+## Create a Work folder
+`c:/UnitySrc`
+
+If you are on Windows and use Crowdstrike, you have to use a root folder called `UnitySrc` to prevent the Virus scanner from slowing the build process down too much. In addition to the name of the folder, you have to set a special registry key. See: [Crowdstrike Dev setup] (https://confluence.unity3d.com/pages/viewpage.action?spaceKey=ITKB&title=CrowdStrike+Developer+Settings)
+
+## Get a Unity License 
+> 1. Goto to https://confluence.unity3d.com/display/GP/Creating+Internal+Developer+License+from+Genesis+Admin+Portal+-+Unity+Pro
+    Or here directly: https://genesis.hq.unity3d.com/ticket/internal-serials/ 
+> 2. Go to the portal. If access is denied, send an email to InternalAccessRequest@unity3d.com
+> 3. Then you should get a code similar to .
+> 4. Install the latest unity binary version (from the official installer)
+> 5. Add the license code to an existing account or create a new one.
+
+## Install Unity from the Hub (necessary for compilation)
+Install a version of Unity from the Hub if you don't already have one. It is imperative that you have an already installed version of Unity so that DLL required by Unity are properly installed. Otherwise you might end up having errors while building the editor resources because Unity won't be able to launch properly.
+
+## SSH Setup for Github
+
+## Clone Unity repo
+- Go to [Unity github](https://github.cds.internal.unity3d.com/unity/unity).
+- Clone repo
+`git clone git@github.cds.internal.unity3d.com:unity/unity.git gunity1`
