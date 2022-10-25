@@ -110,9 +110,56 @@ Diff against local branch
       
     - `--replay-path=VALUE`    Replays test session from specified path
 
+- Some useful parameters when running Unity:
+  - `-createproject`
+  - `-cleanTestPrefs`
+
+
+Some useful test command for project managed by our team:
+
+--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=1
+
+- `perl utr.pl --suite=editor --testproject=Modules/QuickSearch/Tests/QuickSearch --open-report  -cleanTestPrefs --testfilter=SceneProviderTests`
+- `perl utr.pl --suite=editor --testproject=Tests/EditModeAndPlayModeTests/SceneTemplate`
+- `perl utr.pl --suite=editor --testproject=Tests/EditModeAndPlayModeTests/EditorModes`
+- `perl utr.pl --suite=editor --testproject=Tests/EditModeAndPlayModeTests/InspectorWindow`
+- `perl utr.pl --suite=editor --testproject=Tests/EditModeAndPlayModeTests/ShortcutManagerInit`
+
+
 - To attach and debug to a test running with UTR, you have two choices:
     - Add this line where you want to break:
       System.Diagnostics.Debugger.Launch();
 
     Sometimes it doesn't work. You can also add the folowing parameter to utr:
     - `--debug`
+
+## Documentation Generation
+# Unity API documentation
+- For trunk itself, documentation is done in the *.xml files. To generate documentation, use the project:
+    > unity -projectpath Tools/DocTools/UnityDocBrowser/
+
+    You must open the prject twice after a build. Open the menu Window->Internal->Doc Browser
+- To validate the documentation, go into Tools/DocTools, then run
+    > perl ./verify.pl
+
+- To generate the documentation, go into Tools/DocTools, then run
+    > perl ./run.pl
+
+- To generate the documentation for one file, go into Tools/DocTools, then run
+    > perl ./run.pl --onefile Search.QueryEngine_1
+
+    This is essentially generating the html for the documentation in the namespace "Search" for the class "QueryEngine". It is the name of the member in the xml file.
+
+- To run the tests of the APIDocGenerator:
+    - Add this line where you want to break:
+      `System.Diagnostics.Debugger.Launch();`      
+    - `./jam DocGen`
+    - `./jam DocGenTests`
+    - `perl utr.pl --suite=docmodel`
+
+## Entrian setup
+e:\work\unity1\Editor
+e:\work\unity1\Runtime
+e:\work\unity1\Modules
+e:\work\unity1\Tests
+e:\work\unity1\Projects\Jam
