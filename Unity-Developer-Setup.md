@@ -18,6 +18,9 @@ See [this](https://confluence.unity3d.com/display/ITKB/Windows+New+Devices).
 - Go into `c:/Program Files/Git/usr/bin` and rename perl.exe to something else. This ensures git bash will use the Strawberry Perl version of git.
 - Open Git bash, type: `which perl`
 
+Alternatively you can edit your `.bash_profile` file and ensure Strawberry Perl is the FIRST perl:
+`PATH=/c/Strawberry/perl/bin:/c/Strawberry/perl/vendor/:$PATH`
+
 ## Install Visual Studio
 - Download Visual Studio Pro. Enter your Unity credentials.
 - Ensure to have : C++, C# and Unity Tools installed.
