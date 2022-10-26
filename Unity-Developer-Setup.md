@@ -1,5 +1,8 @@
 # How to setup a new machine
 
+## Configure Windows on a new Computer
+See [this](https://confluence.unity3d.com/display/ITKB/Windows+New+Devices).
+
 ## Setup VPN to work from home
 - Install GlobalProtect:
     - https://confluence.unity3d.com/display/ITKB/GlobalProtect+VPN+Setup+Instructions
