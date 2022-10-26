@@ -25,11 +25,11 @@ See [this](https://confluence.unity3d.com/display/ITKB/Windows+New+Devices).
 ## Create a Work folder
 `c:/UnitySrc`
 
-If you are on Windows and use Crowdstrike, you have to use a root folder called `UnitySrc` to prevent the Virus scanner from slowing the build process down too much. In addition to the name of the folder, you have to set a special registry key. See: [Crowdstrike Dev setup] (https://confluence.unity3d.com/pages/viewpage.action?spaceKey=ITKB&title=CrowdStrike+Developer+Settings)
+If you are on Windows and use Crowdstrike, you have to use a root folder called `UnitySrc` to prevent the Virus scanner from slowing the build process down too much. In addition to the name of the folder, you have to set a special registry key. See: [Crowdstrike Dev setup](https://confluence.unity3d.com/pages/viewpage.action?spaceKey=ITKB&title=CrowdStrike+Developer+Settings)
 
 ## Get a Unity License 
-1. Goto to https://confluence.unity3d.com/display/GP/Creating+Internal+Developer+License+from+Genesis+Admin+Portal+-+Unity+Pro
-    Or here directly: https://genesis.hq.unity3d.com/ticket/internal-serials/ 
+1. Check doc for [license setup](https://confluence.unity3d.com/display/GP/Creating+Internal+Developer+License+from+Genesis+Admin+Portal+-+Unity+Pro)
+    Or check [Genesis licensing](https://genesis.hq.unity3d.com/ticket/internal-serials) directly.
 2. Go to the portal. If access is denied, send an email to InternalAccessRequest@unity3d.com
 3. Then you should get a code similar to .
 4. Install the latest unity binary version (from the official installer)
