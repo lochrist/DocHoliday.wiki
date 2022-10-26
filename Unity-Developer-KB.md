@@ -147,8 +147,11 @@ Useful test args: `--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=
     - `--debug`
 
 ## Dots Development
-#dots-monorepo -> Where everything happens and where the current version of Unity is specified.
+- #dots-monorepo -> Where everything happens and where the current version of Unity is specified.
+
 ![image](https://user-images.githubusercontent.com/6123812/198095325-bc414b06-130f-4c31-a3c2-8ffc7fb429fe.png)
+
+- Dots [repo](https://github.cds.internal.unity3d.com/unity/dots)
 
 
 ## Documentation Generation
