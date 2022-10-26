@@ -216,3 +216,8 @@ Validating PR state:
 - To find the **TestRunnerLog.json**. Go to `Artifacts -> build-ReportedArtifacts@build/build/ReportedArtifacts
 
 ![image](https://user-images.githubusercontent.com/6123812/198036873-8bdb9780-26fa-44d1-ab8d-3dfa4e68e138.png)
+
+## Booking office space
+- [Office Space](https://unity3d.officespacesoftware.com/visual-directory/floors/536/neighborhoods/51)
+  - Select a date and book in your neighborhood (red one): 
+![image](https://user-images.githubusercontent.com/6123812/198065048-264aa4f6-faf5-41c7-837e-9ca07fea3f55.png)
