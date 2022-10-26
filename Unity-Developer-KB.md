@@ -146,6 +146,11 @@ Useful test args: `--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=
     Sometimes it doesn't work. You can also add the folowing parameter to utr:
     - `--debug`
 
+## Dots Development
+#dots-monorepo -> Where everything happens and where the current version of Unity is specified.
+![image](https://user-images.githubusercontent.com/6123812/198095325-bc414b06-130f-4c31-a3c2-8ffc7fb429fe.png)
+
+
 ## Documentation Generation
 - For trunk itself, documentation is done in the *.xml files. To generate documentation, use the project:
     - `unity -projectpath Tools/DocTools/UnityDocBrowser/`
