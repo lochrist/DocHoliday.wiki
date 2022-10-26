@@ -134,7 +134,6 @@ Some useful test command for project managed by our team:
     - `--debug`
 
 ## Documentation Generation
-# Unity API documentation
 - For trunk itself, documentation is done in the *.xml files. To generate documentation, use the project:
     - `unity -projectpath Tools/DocTools/UnityDocBrowser/`
 
@@ -177,3 +176,26 @@ The Unity downloader cli allows you to make a build of a branch on katana and do
 ## Bokken
 If using git, you might have to add the existing ssh key to git
 - `ssh -i /path/to/key`
+
+## Managing PRs
+- My PRs in [Unity/unity](https://github.cds.internal.unity3d.com/unity/unity/pulls/sebastienp).
+- My Pr in [Dots](https://github.cds.internal.unity3d.com/unity/dots/pulls/sebastienp).
+
+Validating PR state:
+- [Evergreen](https://evergreen.ds.unity3d.com/). Look at the bottom of the page:
+![image](https://user-images.githubusercontent.com/6123812/198035062-8b7170c5-de10-4404-8b76-6a1a208fea47.png)
+
+- Evergreen on [trunk](https://evergreen.ds.unity3d.com/unity/trunk/queue)
+
+## Yamato Woes
+- Rerun: run the job **as is**, at the commit it was initially run.
+![image](https://user-images.githubusercontent.com/6123812/198035782-5b846716-46f7-4c66-a620-62f470ae7c9b.png)
+
+- Queue job: run a specific job with all the new commits that have been pushed.
+![image](https://user-images.githubusercontent.com/6123812/198036002-a4b22ec6-a7e9-4fe3-8317-70d3e6a4bbe7.png)
+
+- To run a job with specific utr command line arguments. Click the Edit Variables in the Queue job dialog and add arguments to **Bisection**:
+![image](https://user-images.githubusercontent.com/6123812/198036406-d5dd740e-91c9-47f5-b020-2ba4d0f492ac.png)
+
+- To find the **TestRunnerLog.json**. Go to `Artifacts -> build-ReportedArtifacts@build/build/ReportedArtifacts
+![image](https://user-images.githubusercontent.com/6123812/198036873-8bdb9780-26fa-44d1-ab8d-3dfa4e68e138.png)
