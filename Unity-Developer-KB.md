@@ -188,6 +188,7 @@ If using git, you might have to add the existing ssh key to git
 
 Validating PR state:
 - [Evergreen](https://evergreen.ds.unity3d.com/). Look at the bottom of the page:
+
 ![image](https://user-images.githubusercontent.com/6123812/198035062-8b7170c5-de10-4404-8b76-6a1a208fea47.png)
 
 - Evergreen on [trunk](https://evergreen.ds.unity3d.com/unity/trunk/queue)
@@ -200,7 +201,9 @@ Validating PR state:
 ![image](https://user-images.githubusercontent.com/6123812/198036002-a4b22ec6-a7e9-4fe3-8317-70d3e6a4bbe7.png)
 
 - To run a job with specific utr command line arguments. Click the Edit Variables in the Queue job dialog and add arguments to **Bisection**:
+
 ![image](https://user-images.githubusercontent.com/6123812/198036406-d5dd740e-91c9-47f5-b020-2ba4d0f492ac.png)
 
 - To find the **TestRunnerLog.json**. Go to `Artifacts -> build-ReportedArtifacts@build/build/ReportedArtifacts
+
 ![image](https://user-images.githubusercontent.com/6123812/198036873-8bdb9780-26fa-44d1-ab8d-3dfa4e68e138.png)
