@@ -106,14 +106,11 @@ Clean and purge a repo:
 
     - `utr ../tests/qs_run_tests --clean-library --testfilter=TransactionManagerTests --editor-location="D:\travail\unity\hub-installs\2020.2.0a18\Editor"`
     
-- PureCSharpTests:
-    - `perl utr.pl --suite=integration --testfilter=ExpressionEvaluatorTests`
+- PureCSharpTests: `perl utr.pl --suite=integration --testfilter=ExpressionEvaluatorTests`
 
-- Run ApiUpdater tests:
-    - `perl utr.pl --suite=ApiUpdater`
+- Run ApiUpdater tests: `perl utr.pl --suite=ApiUpdater`
 
-- Run Native tests
-    - `perl utr.pl --fail-on-assert --suite=NativeEditor`
+- Run Native tests: `perl utr.pl --fail-on-assert --suite=NativeEditor`
 
 - Some useful parameters for utr:
     - `--reruncount=VALUE`     The maximum number of times to re-run failed tests to discover
@@ -128,9 +125,7 @@ Clean and purge a repo:
   - `-cleanTestPrefs`
 
 
-Some useful test command for project managed by our team:
-
---testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=1
+Useful test args: `--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=1`
 
 - `perl utr.pl --suite=editor --testproject=Modules/QuickSearch/Tests/QuickSearch --open-report  -cleanTestPrefs --testfilter=SceneProviderTests`
 - `perl utr.pl --suite=editor --testproject=Tests/EditModeAndPlayModeTests/SceneTemplate`
@@ -141,7 +136,7 @@ Some useful test command for project managed by our team:
 
 - To attach and debug to a test running with UTR, you have two choices:
     - Add this line where you want to break:
-      System.Diagnostics.Debugger.Launch();
+      `System.Diagnostics.Debugger.Launch();`
 
     Sometimes it doesn't work. You can also add the folowing parameter to utr:
     - `--debug`
@@ -170,12 +165,13 @@ Some useful test command for project managed by our team:
     - `perl utr.pl --suite=docmodel`
 
 ## Entrian setup
+```
 e:\work\unity1\Editor
 e:\work\unity1\Runtime
 e:\work\unity1\Modules
 e:\work\unity1\Tests
 e:\work\unity1\Projects\Jam
-
+```
 ## Resharper giving you errors in C++?
 - Flush the caches: `C:\Users\sebastien.phaneuf\AppData\Local\JetBrains\Transient\ReSharperPlatformVs15\v191_278f5cf5\SolutionCaches`
  
