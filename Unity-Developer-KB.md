@@ -218,10 +218,15 @@ Validating PR state:
 ![image](https://user-images.githubusercontent.com/6123812/198036873-8bdb9780-26fa-44d1-ab8d-3dfa4e68e138.png)
 
 ## Publishing/Promoting QuickSearch
+- Quicksearch on [yamato](https://unity-ci.cds.internal.unity3d.com/project/145)
+- QuickSearch on [github](https://github.cds.internal.unity3d.com/unity/com.unity.quicksearch)
 - [Publish](https://unity-ci.cds.internal.unity3d.com/project/145/branch/master/jobDefinition/.yamato%2Fpromotion.yml%23publish)
 - [Promote](https://unity-ci.cds.internal.unity3d.com/project/145/branch/master/jobDefinition/.yamato%2Fpromotion.yml%23promote)
 - [How to release package](https://confluence.unity3d.com/pages/viewpage.action?spaceKey=RM&title=How-to%3A+Release+Packages)
 - More info on [package promotion](https://github.cds.internal.unity3d.com/unity/rm-package-promotion/tree/master/promotions)
+
+![image](https://user-images.githubusercontent.com/6123812/198068129-d8c724d9-6a60-4db1-af8d-7d2b502851c7.png)
+
 
 ## Booking office space
 - [Office Space](https://unity3d.officespacesoftware.com/visual-directory/floors/536/neighborhoods/51): Select a date and book in your neighborhood (red one): 
