@@ -69,15 +69,20 @@ Clean and purge a repo:
     - `UPM_NPM_CACHE_PATH=D:/Temp/npm UPM_CACHE_PATH=D:/Temp/upm unity -createproject path/to/new/project`
 - Launch a dev Unity build like a build from the Hub
     - `D:\travail\unity\hub-installs\2022.1.0a12\Editor\Unity.exe -projectpath D:/travail/unity/projects/fogbugz/case-1367675 -useHub -hubIPC -cloudEnvironment production -hubSessionId YOUR_SESSION_ID -accessToken YOUR_ACCESS_TOKEN`
+- With UTR:
+```
+run.bat --projectpath Modules/QuickSearch/Tests/QuickSearch
+run.bat --projectpath ../code/UniLisp/projects/UniLispExamples
+run.bat --projectpath ../Projects\UnityProjectsTemplates\DragonCrashers
+```
+
 
 ## Run Unity Tests
 - In Batch mode like Katana
     - `unity -projectPath "C:\Work\tests\NewSceneTemplate_2020" -batchmode -testPlatform editmode -forgetProjectPath -automated "-forceFullStacktrace Assert" -api-profile NET_Standard_2_0 -runTests -automated -accept-apiupdate`
-- With UTR
+- With UTR:
     - `perl utr.pl --suite=editor --fail-on-assert --generate-test-projects=verified --testproject=com.unity.quicksearch --zero-tests-are-ok=1 --testfilter=Unity.QuickSearch.QuickSearchToolTests.Search_SceneObjects(1)`
-
-    - perl utr.pl --suite=editor --fail-on-assert --zero-tests-are-ok=1 --testproject=Modules/QuickSearch/Tests/QuickSearch --clean-library`
-
+    - `perl utr.pl --suite=editor --fail-on-assert --zero-tests-are-ok=1 --testproject=Modules/QuickSearch/Tests/QuickSearch --clean-library`
      -` perl utr.pl --suite=editor --fail-on-assert --zero-tests-are-ok=1 --testproject=Tests/EditModeAndPlayModeTests/GraphToolsFoundation --clean-library`
 - With UTR like Yamato
     - Need qs_run_test project (found on Seb's google drive)
