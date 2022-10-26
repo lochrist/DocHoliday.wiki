@@ -23,6 +23,11 @@ Very useful for listing commits since last trunk PR.
 Diff against local branch
 - `git difftool -d -b <branch name>`
 
+Undo changes on a file:
+- `git checkout -- <filePath>`
+
+Clean and purge a repo:
+- `git clean -dfx`
 
 ## Build unity
 
