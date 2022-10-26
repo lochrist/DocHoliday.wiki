@@ -1,5 +1,10 @@
 This is a Knowledge base of snippets and shortcut to help your work as a Unity Developer (git, confluence and internal Unity tools)
 
+## Useful links
+- [Okta](https://unity.okta.com/app/UserHome)
+- [Unity Internal Doc](https://internaldocs.unity.com/)
+- [Service Desk](https://jira.unity3d.com/plugins/servlet/desk)
+
 ## Git
 
 - If you merge trunk in a branch and someone else pushes to it before you merge, you need to:
