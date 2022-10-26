@@ -28,6 +28,9 @@ Very useful for listing commits since last trunk PR.
 Diff against local branch
 - `git difftool -d -b <branch name>`
 
+Resolve a conflict
+- `git mergetool <filename>`
+
 Undo changes on a file:
 - `git checkout -- <filePath>`
 
