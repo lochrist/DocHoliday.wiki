@@ -28,19 +28,18 @@ See [this](https://confluence.unity3d.com/display/ITKB/Windows+New+Devices).
 If you are on Windows and use Crowdstrike, you have to use a root folder called `UnitySrc` to prevent the Virus scanner from slowing the build process down too much. In addition to the name of the folder, you have to set a special registry key. See: [Crowdstrike Dev setup] (https://confluence.unity3d.com/pages/viewpage.action?spaceKey=ITKB&title=CrowdStrike+Developer+Settings)
 
 ## Get a Unity License 
-> 1. Goto to https://confluence.unity3d.com/display/GP/Creating+Internal+Developer+License+from+Genesis+Admin+Portal+-+Unity+Pro
+1. Goto to https://confluence.unity3d.com/display/GP/Creating+Internal+Developer+License+from+Genesis+Admin+Portal+-+Unity+Pro
     Or here directly: https://genesis.hq.unity3d.com/ticket/internal-serials/ 
-> 2. Go to the portal. If access is denied, send an email to InternalAccessRequest@unity3d.com
-> 3. Then you should get a code similar to .
-> 4. Install the latest unity binary version (from the official installer)
-> 5. Add the license code to an existing account or create a new one.
+2. Go to the portal. If access is denied, send an email to InternalAccessRequest@unity3d.com
+3. Then you should get a code similar to .
+4. Install the latest unity binary version (from the official installer)
+5. Add the license code to an existing account or create a new one.
 
 ## Install Unity from the Hub (necessary for compilation)
 Install a version of Unity from the Hub if you don't already have one. It is imperative that you have an already installed version of Unity so that DLL required by Unity are properly installed. Otherwise you might end up having errors while building the editor resources because Unity won't be able to launch properly.
 
 ## SSH Setup for Github
-Create [SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
-) and upload it to github.
+Create [SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) and upload it to github.
 
 ## Clone Unity repo
 - Go to [Unity github](https://github.cds.internal.unity3d.com/unity/unity).
