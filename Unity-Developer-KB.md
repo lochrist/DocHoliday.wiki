@@ -7,13 +7,7 @@ This is a Knowledge base of snippets and shortcut to help your work as a Unity D
 
 ## Git
 
-- If you merge trunk in a branch and someone else pushes to it before you merge, you need to:
-  - `git fetch -p`
-  - `git merge <LATEST-COMMIT-SHA>`
-  - `git commit -m "Merge latest changes"`
-  - `git push`
-
-- Worktree
+### Worktree
 In base repo folder:
   - `git worktree add ../path-to-new-worktree trunk`
 
@@ -21,21 +15,56 @@ In base repo folder:
   - `git log --oneline --no-merges --first-parent <hash>..HEAD`
 
 Very useful for listing commits since last trunk PR.
+
+### Branching workflow
+
 - To rebase and force push:
   - `git rebase -i origin/base-branch`
   - `git push origin <your_branch_name> -f`
 
-Diff against local branch
-- `git difftool -d -b <branch name>`
+- If you merge trunk in a branch and someone else pushes to it before you merge, you need to:
+  - `git fetch -p`
+  - `git merge <LATEST-COMMIT-SHA>`
+  - `git commit -m "Merge latest changes"`
+  - `git push`
 
-Resolve a conflict
+- `git pull --rebase <remote>`
+- `git checkout -b <branch>`
+- `git merge <branch>`
+
+
+### Various Diff
+- Diff against local branch: `git difftool -d -b <branch name>`
+- Diff file: `git diff branch1:file branch2:file`
+
+### Stash
+- `git stash` : Put current changes in your working directory into stash for later use. 
+- `git stash pop`: Apply stored stash content into working directory, and clear stash.
+
+### Resolve a conflict
 - `git mergetool <filename>`
 
-Undo changes on a file:
-- `git checkout -- <filePath>`
+### Reset/Undo:
 
-Clean and purge a repo:
-- `git clean -dfx`
+- Discard changes in working directory. This operation is unrecoverable. : `git checkout -- [file]`
+- Reset staging area to match most recent commit, but leave the working directory unchanged. `git reset`
+- Reset staging area and working directory to match most recent commit and overwrites all changes in the working directory: `git reset --hard`
+- Resets both the staging area & working directory to match. Deletes uncommitted changes, and all commits after <commit>. : `git reset --hard <commit>`
+
+
+### Clean and purge a repo:
+- `git clean -dffx`
+
+### Patch
+`<any diff expression> > ../patches/patchfile.patch`
+Generate a patch
+
+- Apply a Patch: `git apply patch_file.patch`
+
+### Good Git cheatsheet
+- [50 commands you should know](https://www.freecodecamp.org/news/git-cheat-sheet/)
+- [Cheat sheet Poster](https://doabledanny.gumroad.com/l/git-commands-cheat-sheet-pdf)
+- [Bigger and better cheatsheet](https://about.gitlab.com/images/press/git-cheat-sheet.pdf)
 
 ## Build unity
 
