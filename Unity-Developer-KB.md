@@ -208,11 +208,11 @@ Useful test args: `--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=
 
 ## Entrian setup
 ```
-e:\work\unity1\Editor
-e:\work\unity1\Runtime
-e:\work\unity1\Modules
-e:\work\unity1\Tests
-e:\work\unity1\Projects\Jam
+e:\UnitySrc\gunity1\Editor
+e:\UnitySrc\gunity1\Runtime
+e:\UnitySrc\gunity1\Modules
+e:\UnitySrc\gunity1\Tests
+e:\UnitySrc\gunity1\Projects\Jam
 ```
 ## Resharper giving you errors in C++?
 - Flush the caches: `C:\Users\sebastien.phaneuf\AppData\Local\JetBrains\Transient\ReSharperPlatformVs15\v191_278f5cf5\SolutionCaches`
