@@ -182,6 +182,37 @@ Useful test args: `--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=
 
 - Dots [repo](https://github.cds.internal.unity3d.com/unity/dots)
 
+## Testcases template
+```cs
+public class QueryEngineTestCase
+{
+   public string query;
+
+   public QueryEngineTestCase(string query)
+   {
+       this.query = query;
+   }
+
+   public override string ToString()
+   {
+       return query;
+   }
+}
+
+public class QueryEngineTests
+{
+    public static IEnumerable<QueryEngineTestCase> GetQueryEngineTestCase()
+    {
+        yield return new QueryEngineTestCase("c=Boid") {};
+    }
+
+    [Test]
+    void ConvertToHierarchySearch([ValueSource(nameof(GetQueryEngineTestCase))] QueryEngineTestCase test)
+    {
+
+    }
+}
+```
 
 ## Documentation Generation
 - For trunk itself, documentation is done in the *.xml files. To generate documentation, use the project:
