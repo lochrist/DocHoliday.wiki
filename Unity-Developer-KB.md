@@ -207,7 +207,7 @@ public class QueryEngineTests
     }
 
     [Test]
-    void ConvertToHierarchySearch([ValueSource(nameof(GetQueryEngineTestCase))] QueryEngineTestCase test)
+    public void ConvertToHierarchySearch([ValueSource(nameof(GetQueryEngineTestCase))] QueryEngineTestCase test)
     {
 
     }
