@@ -57,6 +57,7 @@ Very useful for listing commits since last trunk PR.
 
 ### Patch
 `<any diff expression> > ../patches/patchfile.patch`
+
 Generate a patch
 
 - Apply a Patch: `git apply patch_file.patch`
