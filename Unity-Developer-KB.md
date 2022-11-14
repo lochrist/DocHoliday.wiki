@@ -60,7 +60,7 @@ Very useful for listing commits since last trunk PR.
 
 Generate a patch
 
-- Apply a Patch: `git apply patch_file.patch`
+- Apply a Patch: `git apply --index --3way patch_file.patch`
 
 ### Good Git cheatsheet
 - [50 commands you should know](https://www.freecodecamp.org/news/git-cheat-sheet/)
