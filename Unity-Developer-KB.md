@@ -176,6 +176,34 @@ Useful test args: `--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=
     Sometimes it doesn't work. You can also add the folowing parameter to utr:
     - `--debug`
 
+## Integration Tests
+**No satisfying solution for now...**
+
+Some information [here](https://internaldocs.unity.com/automation/TestFrameworks/IntegrationTests/RunningTests/)
+
+Run with Visual Studio
+
+1) You need Visual Studio with Resharper installed
+2) Run jam ManagedProjectFiles from the command line.
+3)  Open the generated Projects/CSharp/Unity.CSharpProjects.gen.sln solution.
+4) Open a test .cs file.
+5) Resharper will display a bubble next to each test, click it to run.
+
+Manual method:
+1) Run the test from utr. Found the artifacts path:
+![image](https://user-images.githubusercontent.com/6123812/203405544-3992cfa1-f326-4211-8a81-9913d79920bd.png)
+
+2) This folder should contain Artifacts explaining where the generated projects have been put on disk:
+![image](https://user-images.githubusercontent.com/6123812/203406198-5ddd9d9d-3de5-4e5c-b4b9-8e6eb2e6b06e.png)
+
+4) Open the RawLog and look for the command line arguments passed to Unity:
+![image](https://user-images.githubusercontent.com/6123812/203406412-fbcf544a-37fc-4cb8-ad42-6fbfeba884ef.png)
+
+
+5) Go to the generated folder and open it with Unity:
+![image](https://user-images.githubusercontent.com/6123812/203405888-903750c1-4ee7-4b20-944f-2715f3ea6167.png)
+
+
 ## Dots Development
 - #dots-monorepo -> Where everything happens and where the current version of Unity is specified.
 
