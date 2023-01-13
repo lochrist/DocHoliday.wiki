@@ -60,8 +60,7 @@ Very useful for listing commits since last trunk PR.
 
 Generate a patch
 
-- Apply a Patch: `git apply --index --3way patch_file.patch`
-- Apply a Patch: `git am --3way patch_file.patch` // Seems to apply a patch with interactivity (simular to merge rebase)
+- Apply a Patch: `git apply --reject patch_file.patch` (--reject will apply as mush as possible even if some part fail)
 
 ### Good Git cheatsheet
 - [50 commands you should know](https://www.freecodecamp.org/news/git-cheat-sheet/)
