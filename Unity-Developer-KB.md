@@ -62,6 +62,10 @@ Generate a patch
 
 - Apply a Patch: `git apply --reject patch_file.patch` (--reject will apply as mush as possible even if some part fail)
 
+Generate a path from a PR:
+
+- Just add `.patch` or `.diff` to the github PR
+
 ### Good Git cheatsheet
 - [50 commands you should know](https://www.freecodecamp.org/news/git-cheat-sheet/)
 - [Cheat sheet Poster](https://doabledanny.gumroad.com/l/git-commands-cheat-sheet-pdf)
