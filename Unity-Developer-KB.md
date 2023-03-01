@@ -32,6 +32,11 @@ Very useful for listing commits since last trunk PR.
 - `git checkout -b <branch>`
 - `git merge <branch>`
 
+### Rebasing
+Rebasing on hierarchy/develop
+- `git pull --rebase origin hierarchy/develop`
+- Fix all conflicts
+- `git push --force` # You need to force push to force rewriting commit history
 
 ### Various Diff
 - Diff against local branch: `git difftool -d -b <branch name>`
