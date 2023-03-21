@@ -275,6 +275,12 @@ public class QueryEngineTests
     - `./jam DocGenTests`
     - `perl utr.pl --suite=docmodel`
 
+## Unity preferences
+Registry: Computer\HKEY_CURRENT_USER\SOFTWARE\Unity Technologies\Unity Editor 5.x
+
+![Registry](https://user-images.githubusercontent.com/6123812/226606083-0a8149d9-b4da-40ab-96f5-595974c864e5.png)
+
+
 ## Entrian setup
 ```
 e:\UnitySrc\gunity1\Editor
