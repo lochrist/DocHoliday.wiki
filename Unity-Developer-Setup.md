@@ -21,8 +21,11 @@ Alternatively you can edit your `.bash_profile` file and ensure Strawberry Perl 
 `PATH=/c/Strawberry/perl/bin:/c/Strawberry/perl/vendor/:$PATH`
 
 ## Install Visual Studio
-- Download Visual Studio Pro. Enter your Unity credentials.
+- Download Visual Studio Pro
 - Ensure to have : C++, C# and Unity Tools installed.
+- Go to https://visualstudio.microsoft.com/
+- Ensure you can log with your Okta identifier.
+- Enter Okta identifier in Licensing windoe of Visual Studio
 
 ## Create a Work folder
 `c:/UnitySrc`
