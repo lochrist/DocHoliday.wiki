@@ -27,6 +27,9 @@ Alternatively you can edit your `.bash_profile` file and ensure Strawberry Perl 
 - Ensure you can log with your Okta identifier.
 - Enter Okta identifier in Licensing windoe of Visual Studio
 
+# Resharper
+- Licensing server is: http://jetbrains.hq.unity3d.com/
+
 ## Create a Work folder
 `c:/UnitySrc`
 
