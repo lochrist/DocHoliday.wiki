@@ -70,6 +70,7 @@ Generate a patch
 Generate a path from a PR:
 
 - Just add `.patch` or `.diff` to the github PR
+- Example: `https://github.cds.internal.unity3d.com/unity/unity/pull/24030.diff`
 
 ### Good Git cheatsheet
 - [50 commands you should know](https://www.freecodecamp.org/news/git-cheat-sheet/)
