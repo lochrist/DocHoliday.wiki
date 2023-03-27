@@ -66,6 +66,8 @@ Rebasing on hierarchy/develop
 Generate a patch
 
 - Apply a Patch: `git apply --reject patch_file.patch` (--reject will apply as mush as possible even if some part fail)
+- If patch file is properly formatted `git am -3 <patch file>`
+- Fork has a nice Apply patch functionality. Not sure if it keeps conflict markers.
 
 Generate a path from a PR:
 
