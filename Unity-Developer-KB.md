@@ -281,6 +281,7 @@ public class QueryEngineTests
 ## Package documentation
 - Install the Package Doc Manager: https://github.cds.internal.unity3d.com/unity/com.unity.package-manager-doctools
   - Installing using URL in the package manager didn't work. I had to download the package and link to it.
+- More [info](https://confluence.unity3d.com/display/DOCS/Package+Manager+Doc+Tools) on package documentation.
 - Open Package manager, select the package in your project you want to validate. See that there is a new Validate button
 ![image](https://user-images.githubusercontent.com/6123812/228250022-61e24c01-e241-4832-bb8c-1637d5c24684.png)
 - Press Validate and View Results.
