@@ -74,6 +74,13 @@ Generate a path from a PR:
 - Just add `.patch` or `.diff` to the github PR
 - Example: `https://github.cds.internal.unity3d.com/unity/unity/pull/24030.diff`
 
+## Squash all commits of a branch
+Assuming `origin/feature_branch` is your feature branch and you want to squash it against `trunk`
+- `git reset --soft trunk`
+- `git add .`
+- `git commit -m "squash it baby!"`
+
+from [stackoverflow](https://stackoverflow.com/questions/25356810/git-how-to-squash-all-commits-on-branch)
 ### Good Git cheatsheet
 - [50 commands you should know](https://www.freecodecamp.org/news/git-cheat-sheet/)
 - [Cheat sheet Poster](https://doabledanny.gumroad.com/l/git-commands-cheat-sheet-pdf)
