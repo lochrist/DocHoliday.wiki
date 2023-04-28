@@ -338,6 +338,11 @@ Validating PR state:
 - Rerun: run the job **as is**, at the commit it was initially run.
 ![image](https://user-images.githubusercontent.com/6123812/198035782-5b846716-46f7-4c66-a620-62f470ae7c9b.png)
 
+QuickSearch builder is in **Test EditorTests - WindowsEditor - Part 4 of 10**
+
+![image](https://user-images.githubusercontent.com/6123812/235154907-ee842813-20ca-41f0-a3c9-11fb00d0cef3.png)
+
+
 - Queue job: run a specific job with all the new commits that have been pushed.
 ![image](https://user-images.githubusercontent.com/6123812/198036002-a4b22ec6-a7e9-4fe3-8317-70d3e6a4bbe7.png)
 
