@@ -337,6 +337,7 @@ Validating PR state:
 - [Yamato for Katana Users](https://confluence.unity3d.com/pages/viewpage.action?spaceKey=ES&title=Yamato+FAQ+for+Katana+Users)
 - Rerun: run the job **as is**, at the commit it was initially run.
 ![image](https://user-images.githubusercontent.com/6123812/198035782-5b846716-46f7-4c66-a620-62f470ae7c9b.png)
+- If you want to know which builder runs which project check [here](https://raw.github.cds.internal.unity3d.com/unity/unity/trunk/Tests/Sharding/EditorTests_ProjectToShardMap.md?token=GHSAT0AAAAAAAAAOLK74VSZ4PTPRCUW54O6ZHE2HUQ)
 
 QuickSearch builder is in **Test EditorTests - WindowsEditor - Part 4 of 10**
 
