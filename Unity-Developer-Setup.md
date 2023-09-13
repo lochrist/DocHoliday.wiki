@@ -27,8 +27,21 @@ Alternatively you can edit your `.bash_profile` file and ensure Strawberry Perl 
 - Ensure you can log with your Okta identifier.
 - Enter Okta identifier in Licensing windoe of Visual Studio
 
-# Resharper
+Extensions for Visual Studio:
+- Resharper
+- Github copilot (Visual Studio will ask to log onto github. It must be github enterprise of Unity)
+
+## Resharper
 - Licensing server is: http://jetbrains.hq.unity3d.com/
+
+## Install Entrian
+- License must be copied
+
+## Beyond Compare
+- License is in 1Password
+
+## Visual Assist
+- License must be copied
 
 ## Create a Work folder
 `c:/UnitySrc`
