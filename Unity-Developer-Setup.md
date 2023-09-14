@@ -35,13 +35,13 @@ Extensions for Visual Studio:
 - Licensing server is: http://jetbrains.hq.unity3d.com/
 
 ## Install Entrian
-- License must be copied
+- License is in 1Password
 
 ## Beyond Compare
 - License is in 1Password
 
 ## Visual Assist
-- License must be copied
+- License is in 1Password
 
 ## Create a Work folder
 `c:/UnitySrc`
