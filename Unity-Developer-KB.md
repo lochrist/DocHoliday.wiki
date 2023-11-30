@@ -195,6 +195,20 @@ Useful test args: `--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=
     Sometimes it doesn't work. You can also add the folowing parameter to utr:
     - `--debug`
 
+## Native tests
+In order to debug native tests you can:
+- Compile Unity in debug
+- run the following Unity command:
+- `perl utr.pl --suite=native --testfilter=HierarchyCore --debug`
+- This will allow you to attach your debugger to the process and you can put break point in your native tests.
+
+You can also start unity using Visual Studio and specify the following switch:
+- `-runNativeTests HierarchyCore`
+![image](https://github.com/lochrist/DocHoliday/assets/6123812/ab5ceac9-eaa8-4577-b2ae-29fdf63510f2)
+
+
+
+
 ## Integration Tests
 **No satisfying solution for now...**
 
