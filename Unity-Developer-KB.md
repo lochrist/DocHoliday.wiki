@@ -197,7 +197,7 @@ Useful test args: `--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=
 
 ## Native tests
 To run the native tests:
-- `run test native HierarchyCore`
+- `./run test native HierarchyCore`
 
 In order to debug native tests you can:
 - Compile Unity in debug
