@@ -350,6 +350,18 @@ Validating PR state:
 
 - Evergreen on [trunk](https://evergreen.ds.unity3d.com/unity/trunk/queue)
 
+## Yamato Search Builders
+- 22.3 : 
+
+- 23.2 (see Tests/Sharding)
+   - --testproject=Modules/QuickSearch/Tests/AttributeValidation (Test EditorTests - WindowsEditor - Part 7 of 10)
+   - --testproject=Modules/QuickSearch/Tests/QuickSearch (Test EditorTests - WindowsEditor - Part 4 of 10)
+   - --testproject=Modules/QuickSearch/Tests/SearchExamples (Test EditorTests - WindowsEditor - Part 6 of 10)
+- 23.3 (see Tests/Sharding)
+   - --testproject=Modules/QuickSearch/Tests/AttributeValidation (Test EditorTests - WindowsEditor - Part 6 of 10)
+   - --testproject=Modules/QuickSearch/Tests/QuickSearch (Test EditorTests - WindowsEditor - Part 9 of 10)
+   - --testproject=Modules/QuickSearch/Tests/SearchExamples (Test EditorTests - WindowsEditor - Part 4 of 10)
+
 ## Yamato Woes
 - [Yamato for Katana Users](https://confluence.unity3d.com/pages/viewpage.action?spaceKey=ES&title=Yamato+FAQ+for+Katana+Users)
 - Rerun: run the job **as is**, at the commit it was initially run.
