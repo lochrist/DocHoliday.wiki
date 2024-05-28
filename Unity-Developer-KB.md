@@ -186,6 +186,7 @@ Useful test args: `--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=
 - `perl utr.pl --suite=editor --testproject=Tests/EditModeAndPlayModeTests/EditorModes`
 - `perl utr.pl --suite=editor --testproject=Tests/EditModeAndPlayModeTests/InspectorWindow`
 - `perl utr.pl --suite=editor --testproject=Tests/EditModeAndPlayModeTests/ShortcutManagerInit`
+- `perl utr.pl --suite=editor --testproject=Hierarchy`
 
 
 - To attach and debug to a test running with UTR, you have two choices:
@@ -198,6 +199,7 @@ Useful test args: `--testproject=Modules/QuickSearch/Tests/QuickSearch --repeat=
 ## Native tests
 To run the native tests:
 - `./run test native HierarchyCore`
+- `./run test native Hierarchy`
 
 In order to debug native tests you can:
 - Compile Unity in debug
