@@ -373,6 +373,7 @@ Validating PR state:
    - --testproject=Modules/QuickSearch/Tests/AttributeValidation (Test EditorTests - MacEditor (macOS 11.5) - Part 3 of 10)
    - --testproject=Modules/QuickSearch/Tests/QuickSearch (Test EditorTests - MacEditor (macOS 11.5) - Part 1 of 10)
    - --testproject=Modules/QuickSearch/Tests/SearchExamples (Test EditorTests - MacEditor (macOS 11.5) - Part 2 of 10)
+- Neutron: we need to run the UXEngineering builder. See [AreaGroup Builders](https://internaldocs.unity.com/version/neutron/main/development_process/ci/area-jobs/) for more information.
 
 ## Yamato Woes
 - [Yamato for Katana Users](https://confluence.unity3d.com/pages/viewpage.action?spaceKey=ES&title=Yamato+FAQ+for+Katana+Users)
