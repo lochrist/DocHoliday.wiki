@@ -375,6 +375,18 @@ Validating PR state:
    - --testproject=Modules/QuickSearch/Tests/SearchExamples (Test EditorTests - MacEditor (macOS 11.5) - Part 2 of 10)
 - Neutron: we need to run the UXEngineering builder. See [AreaGroup Builders](https://internaldocs.unity.com/version/neutron/main/development_process/ci/area-jobs/) for more information.
 
+## Yamato Hierarchy Builders In Neutron
+The file `<Neutron>\Tests\EditModeAndPlayModeTestsProjectListToAreaMap.md` stores a mapping between Test project and which Area builder will run it:
+
+`| Tests/EditModeAndPlayModeTests/Hierarchy | UX Engineering |`
+
+Then you need to find the proper builder on Yamato:
+
+For Hierarchy you can use the following builder configuration:
+
+- Unity7 Win 10 ([QV] Test EditorTests - WindowsEditor (CoreCLR - Win10) [UX Engineering])
+    - --testproject=Tests/EditModeAndPlayModeTests/Hierarchy
+
 ## Yamato Woes
 - [Yamato for Katana Users](https://confluence.unity3d.com/pages/viewpage.action?spaceKey=ES&title=Yamato+FAQ+for+Katana+Users)
 - Rerun: run the job **as is**, at the commit it was initially run.
