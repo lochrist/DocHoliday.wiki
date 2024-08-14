@@ -382,6 +382,9 @@ The file `<Neutron>\Tests\EditModeAndPlayModeTestsProjectListToAreaMap.md` store
 
 Then you need to find the proper builder on Yamato:
 
+![image](https://github.com/user-attachments/assets/897b5a86-4553-422b-8292-a1c436a2533f)
+
+
 For Hierarchy you can use the following builder configuration:
 
 - Unity7 Win 10 ([QV] Test EditorTests - WindowsEditor (CoreCLR - Win10) [UX Engineering])
