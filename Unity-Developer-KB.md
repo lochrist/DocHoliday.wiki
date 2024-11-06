@@ -375,6 +375,14 @@ Validating PR state:
    - --testproject=Modules/QuickSearch/Tests/SearchExamples (Test EditorTests - MacEditor (macOS 11.5) - Part 2 of 10)
 - Neutron: we need to run the UXEngineering builder. See [AreaGroup Builders](https://internaldocs.unity.com/version/neutron/main/development_process/ci/area-jobs/) for more information.
 
+For Trunk, The QuickSearch Project uses these builder for all platforms:
+Modules/QuickSearch/Tests/QuickSearch:
+• Test EditorTests - WindowsEditor - x64 - Part 9 of 10
+• Test EditorTests - WindowsEditor - Arm64 - Part 9 of 10
+• Test EditorTests - LinuxEditor - x64 - Part 8 of 10
+• Test EditorTests - MacEditor - Arm64 - (VM) - Part 1 of 10
+• Test EditorTests - MacEditor - x64 - Part 1 of 10
+
 ## Yamato Hierarchy Builders In Neutron
 The file `<Neutron>\Tests\EditModeAndPlayModeTestsProjectListToAreaMap.md` stores a mapping between Test project and which Area builder will run it:
 
