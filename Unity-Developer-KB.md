@@ -86,6 +86,10 @@ from [stackoverflow](https://stackoverflow.com/questions/25356810/git-how-to-squ
 - [Cheat sheet Poster](https://doabledanny.gumroad.com/l/git-commands-cheat-sheet-pdf)
 - [Bigger and better cheatsheet](https://about.gitlab.com/images/press/git-cheat-sheet.pdf)
 
+### Find unity version containing a specific commit
+- Use [Merge Vision](https://mergevision.ds.unity3d.com/) 
+- This internal doc [article](https://internaldocs.unity.com/editor_and_runtime_development_guide/DevelopmentProcess/merge-vision/merge-vision/) gives more info on this process.
+
 ## Build unity
 
 - Build Debug with
