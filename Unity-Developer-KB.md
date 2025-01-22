@@ -389,6 +389,7 @@ For Trunk, The QuickSearch Project uses these builder for all platforms:
 
 For trunk The SceneTemplate project uses these builder for all platform:
 Tests/EditModeAndPlayModeTests/SceneTemplate:
+
 • Test EditorTests - WindowsEditor - x64 - Part 9 of 10
 • Test EditorTests - WindowsEditor - x64 - (DebugAllocator) - Part 9 of 10
 • Test EditorTests - WindowsEditor - x64 - (Coverage) - Part 9 of 10
