@@ -390,15 +390,15 @@ For Trunk, The QuickSearch Project uses these builder for all platforms:
 For trunk The SceneTemplate project uses these builder for all platform:
 Tests/EditModeAndPlayModeTests/SceneTemplate:
 
-• Test EditorTests - WindowsEditor - x64 - Part 9 of 10
-• Test EditorTests - WindowsEditor - x64 - (DebugAllocator) - Part 9 of 10
-• Test EditorTests - WindowsEditor - x64 - (Coverage) - Part 9 of 10
-• Test EditorTests - WindowsEditor - Arm64 - Part 9 of 10
-• Test EditorTests - MacEditor - x64 - (Debug) - Part 7 of 10
-• Test EditorTests - MacEditor - x64 - (DebugAllocator) - Part 7 of 10
-• Test EditorTests - MacEditor - Arm64 - (VM) - Part 7 of 10
-• Test EditorTests - MacEditor - x64 - Part 7 of 10
-• Test EditorTests - MacEditor - x64 - (Device) - Part 7 of 10
+- Test EditorTests - WindowsEditor - x64 - Part 9 of 10
+- Test EditorTests - WindowsEditor - x64 - (DebugAllocator) - Part 9 of 10
+- Test EditorTests - WindowsEditor - x64 - (Coverage) - Part 9 of 10
+- Test EditorTests - WindowsEditor - Arm64 - Part 9 of 10
+- Test EditorTests - MacEditor - x64 - (Debug) - Part 7 of 10
+- Test EditorTests - MacEditor - x64 - (DebugAllocator) - Part 7 of 10
+- Test EditorTests - MacEditor - Arm64 - (VM) - Part 7 of 10
+- Test EditorTests - MacEditor - x64 - Part 7 of 10
+- Test EditorTests - MacEditor - x64 - (Device) - Part 7 of 10
 
 ## Yamato Hierarchy Builders In Neutron
 The file `<Neutron>\Tests\EditModeAndPlayModeTestsProjectListToAreaMap.md` stores a mapping between Test project and which Area builder will run it:
