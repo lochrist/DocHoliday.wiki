@@ -4,7 +4,7 @@
 See [this](https://confluence.unity3d.com/display/ITKB/Windows+New+Devices).
 
 ## Setup VPN to work from home
-- Install [GlobalProtect](https://confluence.unity3d.com/display/ITKB/GlobalProtect+VPN+Setup+Instructions)
+- Install [GlobalProtect](https://helpdesk.unity3d.com/support/solutions/articles/19000103969-Set-up-and-use-GlobalProtect-VPN-on-Windows)
 
 ## Install Slack
 - [Slack](unity3d.slack.com)
