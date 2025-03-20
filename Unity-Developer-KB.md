@@ -400,6 +400,17 @@ Tests/EditModeAndPlayModeTests/SceneTemplate:
 - Test EditorTests - MacEditor - x64 - Part 7 of 10
 - Test EditorTests - MacEditor - x64 - (Device) - Part 7 of 10
 
+
+Tests/EditModeAndPlayModeTests/Settings:
+• Test EditorTests - WindowsEditor - x64 - Part 2 of 10
+• Test EditorTests - WindowsEditor - x64 - (DebugAllocator) - Part 2 of 10
+• Test EditorTests - WindowsEditor - x64 - (Coverage) - Part 2 of 10
+• Test EditorTests - WindowsEditor - Arm64 - Part 2 of 10
+• Test EditorTests - MacEditor - x64 - (Debug) - Part 3 of 10
+• Test EditorTests - MacEditor - x64 - (DebugAllocator) - Part 3 of 10
+• Test EditorTests - MacEditor - Arm64 - (VM) - Part 3 of 10
+• Test EditorTests - MacEditor - x64 - Part 3 of 10
+• Test EditorTests - MacEditor - x64 - (Device) - Part 3 of 10
 ## Yamato Hierarchy Builders In Neutron
 The file `<Neutron>\Tests\EditModeAndPlayModeTestsProjectListToAreaMap.md` stores a mapping between Test project and which Area builder will run it:
 
