@@ -400,8 +400,9 @@ Tests/EditModeAndPlayModeTests/SceneTemplate:
 - Test EditorTests - MacEditor - x64 - Part 7 of 10
 - Test EditorTests - MacEditor - x64 - (Device) - Part 7 of 10
 
-
+For trunk The Settings project uses these builder for all platform:
 Tests/EditModeAndPlayModeTests/Settings:
+
 • Test EditorTests - WindowsEditor - x64 - Part 2 of 10
 • Test EditorTests - WindowsEditor - x64 - (DebugAllocator) - Part 2 of 10
 • Test EditorTests - WindowsEditor - x64 - (Coverage) - Part 2 of 10
