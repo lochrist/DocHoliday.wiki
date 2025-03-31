@@ -69,3 +69,6 @@ Create [SSH key](https://docs.github.com/en/authentication/connecting-to-github-
 
 ## Compile Unity and tests it!
 See [Unity Developer KB](Unity-Developer-KB) for more information on compilation.
+
+## Pray the IT Gods
+Do it.
