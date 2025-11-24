@@ -466,3 +466,11 @@ Steps to get the package ready for Package Manager:
 ## Booking office space
 - [Office Space](https://unity3d.officespacesoftware.com/visual-directory/floors/536/neighborhoods/51): Select a date and book in your neighborhood (red one): 
 ![image](https://user-images.githubusercontent.com/6123812/198065048-264aa4f6-faf5-41c7-837e-9ca07fea3f55.png)
+
+## Adding a new project to CI:
+- Add your project
+- Add it to the file: 
+   - CI/UnityCI.Cookbook/Settings/ProjectListSettings.cs
+   - CI/UnityCI.Cookbook/Settings/TestableProjectSettings.cs
+- Run `Tools/CI/regenerate-ci.cmd` to properly generate the various recipes.
+- Checkin the change files.
