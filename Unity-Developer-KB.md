@@ -474,3 +474,6 @@ Steps to get the package ready for Package Manager:
    - CI/UnityCI.Cookbook/Settings/TestableProjectSettings.cs
 - Run `Tools/CI/regenerate-ci.cmd` to properly generate the various recipes.
 - Checkin the change files.
+
+## Attach to debugger on mac
+- If using Visual Studio Code: open command palette, select Attach to Unity Editor.
