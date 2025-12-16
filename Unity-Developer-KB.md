@@ -482,4 +482,4 @@ Steps to get the package ready for Package Manager:
 - Detailed explanations by xianen: https://unity.slack.com/archives/GETHTJA13/p1756395141900759?thread_ts=1756393658.079909&cid=GETHTJA13
 - Open the project: `Tests/Gen/ByModule/Core-AsmDef`
 - `perl utr.pl --suite=editor --testprojects=“Tests/Gen/ByModule/Core-AsmDef” --testfilter=“Your Test”`
-
+- Scene Template: `up Tests/Gen/ByModule/SceneTemplateEditor-AsmDef`
