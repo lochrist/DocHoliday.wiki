@@ -356,6 +356,9 @@ Validating PR state:
 
 - Evergreen on [trunk](https://evergreen.ds.unity3d.com/unity/trunk/queue)
 
+## Yamato commands
+All PR commands can be seen [here](https://internaldocs.unity.com/editor_and_runtime_development_guide/DevelopmentProcess/pr-process/pr-commands/?utm_source=github&utm_medium=pr-body&utm_campaign=shipyard).
+
 ## Yamato Builders
 - 21.3 : guess work. 
    --testproject=Modules/QuickSearch/Tests/QuickSearch (Test EditorTests - WindowsEditor - Part 4 of 4, remainder)
