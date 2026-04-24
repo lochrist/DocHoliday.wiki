@@ -32,7 +32,7 @@ Extensions for Visual Studio:
 - Github copilot (Visual Studio will ask to log onto github. It must be github enterprise of Unity)
 
 ## Resharper
-- Licensing server is: http://jetbrains.hq.unity3d.com/
+- Licensing server is: https://unity.jetbrains-ide-services.com/
 
 ## Install Entrian
 - License is in 1Password
